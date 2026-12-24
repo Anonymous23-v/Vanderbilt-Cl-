@@ -1,0 +1,6 @@
+{
+  "name": "VANDERBILT CLÃ",
+  "description": "Portal oficial do Vanderbilt Clã: identidade institucional, código de conduta, cadastro de novos membros com comprovativo em PDF/PNG e painel administrativo protegido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
